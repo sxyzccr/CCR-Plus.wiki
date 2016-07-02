@@ -7,8 +7,8 @@ CCR Plus 基于 GPLv3，参考 [LICENSE](https://raw.githubusercontent.com/sxyzc
 ## 下载与安装
 你可以直接下载源代码，并从源代码构建 CCR Plus：
 
-* Windows 构建方法
-* Linux 构建方法
+* [Windows 构建方法](https://github.com/sxyzccr/CCR-Plus/wiki/Windows-Build)
+* [Linux 构建方法](https://github.com/sxyzccr/CCR-Plus/wiki/Linux-Build)
 
 
 ## 新增功能
@@ -31,7 +31,7 @@ CCR Plus 基于 GPLv3，参考 [LICENSE](https://raw.githubusercontent.com/sxyzc
 
 ### Linux
 1. 请注意设置某些文件的可执行权限。
-2. 竞赛目录不要放在Windows文件系统(NTFS, FAT)中，要放在 Linux 文件系统(Ext3, Ext4)中。
+2. 竞赛目录不要放在 Windows 文件系统(NTFS, FAT)中，要放在 Linux 文件系统(Ext3, Ext4)中。
 3. 如果使用选手名单后中文显示乱码，请转换名单的文件编码为 UTF-8，行尾格式为 Unix。
 
 
