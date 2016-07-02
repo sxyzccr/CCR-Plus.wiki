@@ -6,12 +6,14 @@ CCR Plus 基于 GPLv3，参考 [LICENSE](https://raw.githubusercontent.com/sxyzc
 
 ## 下载与安装
 你可以直接下载源代码，并从源代码构建 CCR Plus：
+
 * Windows 构建方法
 * Linux 构建方法
 
 
 ## 新增功能
 下面列出了 CCR Plus 相对于原版 CCR 的重大改进：
+
 1. 支持 Linux 操作系统。
 2. 支持直接移动表头来更改题目顺序。
 3. 更方便地选择测评某几项。
@@ -35,6 +37,7 @@ CCR Plus 基于 GPLv3，参考 [LICENSE](https://raw.githubusercontent.com/sxyzc
 
 ## BUG
 下面列出了一些已知且暂时无法修复的 BUG：
+
 ### Windows
 1. 如果选手的程序编译超时，测评器可能无法结束一个叫 cc1plus 的进程。必要时需手动结束该进程，以免占用系统资源。
 
