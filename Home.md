@@ -10,7 +10,8 @@ CCR Plus 基于 GPLv3，参考 [LICENSE](https://raw.githubusercontent.com/sxyzc
 * Linux 构建方法
 
 
-## 相对于原版CCR的重大改进
+## 新增功能
+下面列出了 CCR Plus 相对于原版 CCR 的重大改进：
 1. 支持 Linux 操作系统。
 2. 支持直接移动表头来更改题目顺序。
 3. 更方便地选择测评某几项。
